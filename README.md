@@ -1,5 +1,9 @@
 # End-to-End AutoML
 
+
+https://github.com/user-attachments/assets/d4d4edf2-b5c0-4166-94fc-ea0b5e5df60f
+
+
 A modular, end-to-end AutoML engine and Streamlit web app for tabular **Classification** and **Regression**—covering data ingestion, automated preprocessing, feature selection, model benchmarking, hyperparameter tuning, holdout evaluation, and deployable model export.
 
 ![Python](https://img.shields.io/badge/Python-3.11%2B-blue)
